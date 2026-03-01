@@ -1,0 +1,31 @@
+Feeder ID,Region,Input Energy (kWh),Output Energy (kWh),Loss %,Data Type,Transformer ID,Temperature (°C),Load (%),Health Score (%)
+F-01,Region A,1002,803,19.86,Feeder,,,,
+F-02,Region D,1170,1044,10.77,Feeder,,,,
+F-03,Region B,920,798,13.26,Feeder,,,,
+F-04,Region C,1366,1132,17.13,Feeder,,,,
+F-05,Region A,1358,1251,7.88,Feeder,,,,
+F-06,Region D,999,876,12.31,Feeder,,,,
+F-07,Region A,1030,861,16.41,Feeder,,,,
+F-08,Region B,1243,1066,14.24,Feeder,,,,
+F-09,Region D,1285,1074,16.42,Feeder,,,,
+F-10,Region D,1176,996,15.31,Feeder,,,,
+F-11,Region A,1213,1172,3.38,Feeder,,,,
+F-12,Region C,1460,1222,16.3,Feeder,,,,
+F-13,Region D,1410,1221,13.4,Feeder,,,,
+F-14,Region D,1375,1168,15.05,Feeder,,,,
+F-15,Region C,1089,880,19.19,Feeder,,,,
+F-16,Region C,1462,1335,8.69,Feeder,,,,
+F-17,Region A,1143,1060,7.26,Feeder,,,,
+F-18,Region C,1030,782,24.08,Feeder,,,,
+F-19,Region C,920,828,10.0,Feeder,,,,
+F-20,Region A,1173,1022,12.87,Feeder,,,,
+,,,,,Transformer,T1,109,53,24.6
+,,,,,Transformer,T2,99,97,2.2
+,,,,,Transformer,T3,58,65,37.8
+,,,,,Transformer,T4,102,41,34.6
+,,,,,Transformer,T5,69,67,32.2
+,,,,,Transformer,T6,96,99,2.2
+,,,,,Transformer,T7,56,83,27.8
+,,,,,Transformer,T8,57,86,25.6
+,,,,,Transformer,T9,84,53,34.6
+,,,,,Transformer,T10,66,75,28.6
