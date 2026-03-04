@@ -7,7 +7,7 @@ from sklearn.preprocessing import StandardScaler
 
 st.set_page_config(page_title="LossLess AI Dashboard", layout="wide")
 
-st.title("⚡ LossLess AI – Intelligent Grid Monitoring Prototype")
+st.title("⚡ LossLess AI – Intelligent Grid Monitoring ")
 st.markdown("AI-assisted feeder monitoring, transformer risk prediction, and anomaly detection.")
 
 # -------------------------------
